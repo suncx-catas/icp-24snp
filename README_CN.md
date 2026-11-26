@@ -1,0 +1,44 @@
+[English](README.md) | 中文
+
+# 面向椰子工业原料品种鉴定的 24-SNP 分子标记面板
+
+**单位：** 中国热带农业科学院椰子研究所（CRI-CATAS），海南文昌  
+**目标期刊：** *Industrial Crops and Products*（ICP）  
+**版本：** ICP V53.1（2026-06-18）
+
+## 核心亮点
+
+- **独立盲测 100% 准确率**：基于 310 份椰子全基因组重测序数据构建 24-SNP 面板，朴素贝叶斯分类器在 77 份独立盲测样本（含 65 份 PCA 离群样本）上达到 100% 准确鉴定（平衡准确率 = 1.00，Wilson 95% CI：95.3–100%，AUC = 1.00）。
+- **第 5 染色体高度富集**：24 个 SNP 中有 19 个（79%）集中分布于 Chr5（*P* = 4.14 × 10⁻¹⁹），其中 17 个聚集成 ~6 Mb 的核心分化区间（CDI：Chr5:16.2–22.1 Mb，密度达 2.8 SNPs/Mb，为全基因组均值的 7 倍）。
+- **与果皮色泽 GWAS 主效位点共定位**：Chr5 CDI 直接覆盖控制果皮红度的全基因组最强 GWAS 信号 *ABC1K7*（`5:20,259,172` Y→F 错义突变，−log₁₀*P* = 39.66）以及控制黄度的 *HAP8*（−log₁₀*P* = 10.58）。
+- **低成本工业化落地**：适配 KASP 或 MassARRAY 平台，单样本检测成本仅 3–5 美元，可用于原料采购溯源与苗期杂苗早期剔除。
+
+## 摘要
+
+文椰 5 号（W5）与文椰 6 号（W6）是食品、化妆品和生物能源领域的重要椰子品种，但供应链质控长期缺乏低成本的分子鉴别工具。本研究基于 310 份全基因组重测序数据开发了 24-SNP 品种鉴定面板，在 77 份盲测样本中实现 100% 准确分类（平衡准确率 = 1.00；95% Wilson CI：95.3–100%）。基因组分布分析显示 79%（19/24）的位点显著富集于第 5 染色体 16.2–22.1 Mb 区间（*P* = 4.14 × 10⁻¹⁹），并与果皮色泽 GWAS 主效位点 *ABC1K7*（−log₁₀*P* = 39.66）和 *HAP8*（−log₁₀*P* = 10.58）共定位。该面板在 KASP / MassARRAY 平台上单样本成本仅 3–5 美元，为椰子工业供应链提供了快速精准的品种鉴定方案。
+
+## 仓库目录
+
+| 路径 | 说明 |
+|:-----|:-----|
+| `ICP_V53.1.md` | 论文完整手稿（ICP V53.1） |
+| `figures/Fig1.tiff` | 出版级 Figure 1 |
+| `figures/ICP_Fig1_Chr5_GWAS_SNP_CDI.{pdf,png}` | Figure 1：Chr5 GWAS 信号、SNP 分布与 CDI 共定位 |
+| `figures/Fig2.tiff` | 出版级 Figure 2：24-SNP 面板盲测验证与 ROC/AUC |
+| `figures/Fig3.tiff` | 出版级 Figure 3 |
+| `figures/ICP_Fig3_CDI_Characterization.{pdf,png}` | Figure 3：核心分化区间（CDI）特征解析 |
+| `figures/FigS1.tiff` | 出版级补充图 S1 |
+| `figures/ICP_FigS1_Population_Structure.{pdf,png}` | 补充图 S1：群体遗传结构 |
+
+## 相关研究仓库（中国热科院椰子研究所研究平台）
+
+- [`pbj-abc1k7`](https://github.com/suncx-catas/pbj-abc1k7) — *ABC1K7* 调控椰子驯化防御释放与碳重分配的多组学证据
+- [`hr01-breeding`](https://github.com/suncx-catas/hr01-breeding) — 椰子育种经验指标简化的正向–反向多组学验证框架
+- [`fc05-endosperm-atlas`](https://github.com/suncx-catas/fc05-endosperm-atlas) — 椰子液/固胚乳多组织发育代谢图谱
+- [`jxb-endo-dev`](https://github.com/suncx-catas/jxb-endo-dev) — 椰子胚乳液态向固态发育转变的多组学解析
+- [`bmc-endosperm`](https://github.com/suncx-catas/bmc-endosperm) — 椰子胚乳驯化中的转录精简与转录后解偶联
+- [`ptm-align`](https://github.com/suncx-catas/ptm-align) — 椰子初生加厚分生组织跨物种功能对齐框架
+
+## 许可协议
+
+MIT License
