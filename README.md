@@ -11,6 +11,9 @@ English | [中文](README_CN.md)
 - **100% Blind-Test Authentication Accuracy:** Developed from whole-genome resequencing of 310 individuals; a Naive Bayes classifier correctly authenticates all 77 independent blind-test samples (balanced accuracy = 1.00, Wilson 95% CI: 95.3–100%, AUC = 1.00).
 - **Non-Random Clustering on Chr5:** 19 of 24 SNPs (79%) cluster on chromosome 5 (*P* = 4.14 × 10⁻¹⁹, binomial test), with 17 SNPs forming a ~6 Mb Core Differentiation Interval (CDI: Chr5:16.2–22.1 Mb; 2.8 SNPs/Mb, 7× genome average).
 - **GWAS Colocalization with Pericarp Color:** The Chr5 CDI colocalizes with the strongest genome-wide GWAS signals for pericarp redness (*ABC1K7*, `5:20,259,172` Y→F, −log₁₀*P* = 39.66) and yellowness (*HAP8*, −log₁₀*P* = 10.58).
+
+> ⚠️ **Coordinate under verification — ABC1K7 locus:** The Chr5 ~20 Mb coordinate cited here is under verification and should not be cited as settled. A candidate locus at Chr5 ~44.4 Mb (COCNU_11G011440) is being checked; no conclusion has been reached.
+
 - **Industrial-Ready Cost:** Deployable on KASP or MassARRAY platforms at USD 3–5 per sample for supply chain variety traceability and nursery-stage seedling screening.
 
 ## Abstract
