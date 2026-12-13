@@ -42,6 +42,10 @@ Coconut (*Cocos nucifera* L.) cultivars W5 and W6 supply raw materials for food,
 - [`bmc-endosperm`](https://github.com/suncx-catas/bmc-endosperm) — Transcriptional streamlining and post-transcriptional uncoupling
 - [`ptm-align`](https://github.com/suncx-catas/ptm-align) — Cross-species meristem functional alignment framework
 
+## Data Availability
+
+This repository contains only the manuscript and figure files; genotyping data, analysis scripts, and supplementary materials (including Table S2 and Supplementary Software S1) are not in this repository and remain to be deposited. Checked against NCBI on 2026-12-13, accession PRJNA1477953 returned no records in the NCBI BioProject and SRA databases (E-utilities esearch count = 0 in both; esummary returned an error), so it is not publicly retrievable at NCBI as of that date (possibly embargoed/private or erroneous); its data-type attribution is therefore unverified and must not be cited until a public NCBI record is confirmed.
+
 ## License
 
 MIT License
