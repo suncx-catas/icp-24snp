@@ -8,9 +8,9 @@ English | [中文](README_CN.md)
 
 ## Highlights
 
-- **100% Blind-Test Authentication Accuracy:** Developed from whole-genome resequencing of 310 individuals; a Naive Bayes classifier correctly authenticates all 77 independent blind-test samples (balanced accuracy = 1.00, Wilson 95% CI: 95.3–100%, AUC = 1.00).
-- **Non-Random Clustering on Chr5:** 19 of 24 SNPs (79%) cluster on chromosome 5 (*P* = 4.14 × 10⁻¹⁹, binomial test), with 17 SNPs forming a ~6 Mb Core Differentiation Interval (CDI: Chr5:16.2–22.1 Mb; 2.8 SNPs/Mb, 7× genome average).
-- **GWAS Colocalization with Pericarp Color:** The Chr5 CDI colocalizes with the strongest genome-wide GWAS signals for pericarp redness (*ABC1K7*, `5:20,259,172` Y→F, −log₁₀*P* = 39.66) and yellowness (*HAP8*, −log₁₀*P* = 10.58).
+- **Validation Accuracy:** Developed from whole-genome resequencing data (310 individuals sampled; accounted subsets sum to 290—213 training + 12 formal validation + 65 PCA-outlier—with 20 samples' disposition undocumented and to be reconciled); a Naive Bayes classifier correctly classified all 77 validation samples (balanced accuracy = 1.00, Wilson 95% CI: 95.3–100%, AUC = 1.00). Note: the 77 include 12 samples reused from an earlier validation round plus 65 PCA-outlier samples (10 W5 + 67 W6), so this is not a fully independent blind test.
+- **Chr5 Distribution:** 19 of 24 SNPs (79%) are located on chromosome 5, with 17 SNPs within a ~6 Mb Core Differentiation Interval (CDI-panel: Chr5:16.2–22.1 Mb; 2.8 SNPs/Mb) and 2 at Chr5:45.5–55.6 Mb. (Earlier claims of seven-fold density enrichment and a binomial enrichment P value are withdrawn: the density denominator was mistaken and the binomial null does not hold for actively selected, linked SNPs.)
+- **GWAS Colocalization with Pericarp Color:** The Chr5 CDI-panel colocalizes with the strongest genome-wide GWAS signals for pericarp redness (*ABC1K7*, `5:20,259,172` Y→F, −log₁₀*P* = 39.66) and yellowness (*HAP8*, −log₁₀*P* = 10.58).
 
 > ⚠️ **Coordinate under verification — ABC1K7 locus:** The Chr5 ~20 Mb coordinate cited here is under verification and should not be cited as settled. A candidate locus at Chr5 ~44.4 Mb (COCNU_11G011440) is being checked; no conclusion has been reached.
 
@@ -18,7 +18,7 @@ English | [中文](README_CN.md)
 
 ## Abstract
 
-Coconut (*Cocos nucifera* L.) cultivars W5 and W6 supply raw materials for food, cosmetics, and biofuel industries, yet no low-cost molecular tool exists to distinguish them in routine supply chain quality control. From whole-genome resequencing of 310 individuals, we developed a 24-SNP authentication panel achieving 100% accuracy across 77 blind-test samples (balanced accuracy = 1.00; 95% Wilson CI: 95.3–100%). Notably, 19 of 24 SNPs (79%) clustered within chromosome 5 (Chr5:16.2–22.1 Mb, *P* = 4.14 × 10⁻¹⁹), overlapping major GWAS signals for pericarp color—*ABC1K7* (−log₁₀*P* = 39.66, redness) and *HAP8* (−log₁₀*P* = 10.58, yellowness). At USD 3–5 per sample on KASP or MassARRAY platforms, this panel enables rapid, cost-effective industrial authentication of coconut raw materials.
+Coconut (*Cocos nucifera* L.) cultivars W5 and W6 supply raw materials for food, cosmetics, and biofuel industries, yet no low-cost molecular tool exists to distinguish them in routine supply chain quality control. From whole-genome resequencing data (310 individuals sampled; accounted subsets sum to 290, with 20 samples to be reconciled), we developed a 24-SNP authentication panel that correctly classified all 77 validation samples (12 reused from an earlier round + 65 PCA-outlier samples; balanced accuracy = 1.00; 95% Wilson CI: 95.3–100%). Nineteen of 24 SNPs (79%) are located on chromosome 5, 17 of them within Chr5:16.2–22.1 Mb (CDI-panel), overlapping major GWAS signals for pericarp color—*ABC1K7* (−log₁₀*P* = 39.66, redness) and *HAP8* (−log₁₀*P* = 10.58, yellowness). At USD 3–5 per sample on KASP or MassARRAY platforms, this panel enables rapid, cost-effective industrial authentication of coconut raw materials.
 
 ## Contents
 
@@ -26,10 +26,10 @@ Coconut (*Cocos nucifera* L.) cultivars W5 and W6 supply raw materials for food,
 |:-----|:------------|
 | `ICP_V53.1.md` | Full manuscript (ICP V53.1) |
 | `figures/Fig1.tiff` | Publication-quality Figure 1 |
-| `figures/ICP_Fig1_Chr5_GWAS_SNP_CDI.{pdf,png}` | Figure 1: Chr5 GWAS signals, SNP distribution, and CDI colocalization |
+| `figures/ICP_Fig1_Chr5_GWAS_SNP_CDI.{pdf,png}` | Figure 1: Chr5 GWAS signals, SNP distribution, and CDI-panel colocalization |
 | `figures/Fig2.tiff` | Publication-quality Figure 2: 24-SNP panel validation & ROC/AUC |
 | `figures/Fig3.tiff` | Publication-quality Figure 3 |
-| `figures/ICP_Fig3_CDI_Characterization.{pdf,png}` | Figure 3: Core Differentiation Interval (CDI) characterization |
+| `figures/ICP_Fig3_CDI_Characterization.{pdf,png}` | Figure 3: Core Differentiation Interval (CDI-panel) characterization |
 | `figures/FigS1.tiff` | Publication-quality Supplementary Figure S1 |
 | `figures/ICP_FigS1_Population_Structure.{pdf,png}` | Supplementary Figure S1: Population structure |
 
