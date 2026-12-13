@@ -2,6 +2,8 @@
 
 > **Version:** ICP V53.1 — 2026-06-18
 
+> ⚠️ **Coordinate under verification — ABC1K7 locus:** The Chr5 ~20 Mb coordinate cited here is under verification and should not be cited as settled. A candidate locus at Chr5 ~44.4 Mb (COCNU_11G011440) is being checked; no conclusion has been reached.
+
 **Highlights**
 - 79% of variety-authenticating SNPs (19/24) concentrate on a single chromosome—Chr5—far exceeding random expectation (P = 4.14 × 10⁻¹⁹)
 - This non-random concentration forms a ~6 Mb core differentiation interval (CDI) that overlaps the strongest genome-wide GWAS signals for pericarp color (ABC1K7, −log₁₀P = 39.66)
