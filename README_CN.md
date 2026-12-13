@@ -43,7 +43,7 @@
 
 ## 数据获取
 
-本仓库仅含手稿与图文件；基因分型数据、分析脚本与补充材料（包括表 S2 与补充软件 S1）不在本仓库内，尚待存入。2026-12-13 经 NCBI 核查，登录号 PRJNA1477953 在 NCBI BioProject 与 SRA 数据库均无记录（E-utilities esearch 两库 count 均为 0，esummary 返回错误），截至该日该登录号在 NCBI 不可公开检索（可能处于 embargo/私有状态或登录号有误）；其数据类型归属未核实，在确认公开 NCBI 记录前不得引用。
+本仓库仅含手稿与图文件；基因分型数据、分析脚本与补充材料（包括表 S2 与补充软件 S1）不在本仓库内，尚待存入。2026-12-13 经提交者 NCBI Submission Portal 账号核实：BioProject PRJNA1477953（"Transcriptomic profiling of coconut endosperm development across three cultivars reveals decanalization of flavonoid pathway during dwarf cultivar domestication"）为作者上传的 RNA-seq 数据——27 个样本（W5/W6/CK × TP1/TP2/TP3 × 3 个生物学重复；NovaSeq 6000 双端 150 bp，约 6 Gb/样本；BioSample SAMN60825199–SAMN60825225；SRA run SRR39650742–SRR39650768）——目前处于 embargo 状态（to be released），计划 2027-12-31 公开释放；在此之前公开检索不到属正常。PRJNA1477953 为 RNA-seq 登录号，并非全基因组重测序登录号；手稿此前将重测序数据归于此号的说法错误，已更正，重测序数据登录号待补。
 
 ## 许可协议
 
